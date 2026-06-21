@@ -1,0 +1,91 @@
+import type { WarningLight } from '../types'
+
+export const WARNING_LIGHTS: WarningLight[] = [
+  {
+    id: 'engine',
+    icon: '🔧',
+    name: '엔진 경고등',
+    meaning: '엔진 또는 배기가스 관련 이상이 감지됐어요.',
+    action: '가까운 정비소에서 점검받으세요. 장시간 주행은 피하는 게 좋아요.',
+    danger: 'high',
+  },
+  {
+    id: 'oil',
+    icon: '🛢️',
+    name: '엔진오일 경고등',
+    meaning: '엔진오일 압력이 낮거나 오일량이 부족해요.',
+    action: '즉시 안전한 곳에 정차하고 오일량을 확인하세요.',
+    danger: 'critical',
+  },
+  {
+    id: 'battery',
+    icon: '🔋',
+    name: '배터리/충전 경고등',
+    meaning: '배터리 충전이 제대로 되지 않거나 배터리가 약해졌어요.',
+    action: '전조등·히터 등 전기 사용을 줄이고 정비소에서 배터리를 점검하세요.',
+    danger: 'medium',
+  },
+  {
+    id: 'brake',
+    icon: '🛑',
+    name: '브레이크 경고등',
+    meaning: '주차 브레이크가 걸려 있거나, 브레이크 시스템에 문제가 있어요.',
+    action: '주차 브레이크를 해제했는지 확인하고, 계속 켜져 있으면 즉시 점검하세요.',
+    danger: 'critical',
+  },
+  {
+    id: 'tire',
+    icon: '⭕',
+    name: '타이어 공기압 경고등',
+    meaning: '타이어 공기압이 너무 낮거나 너무 높아요.',
+    action: '가까운 주유소나 정비소에서 공기압을 맞춰주세요.',
+    danger: 'medium',
+  },
+  {
+    id: 'coolant',
+    icon: '🌡️',
+    name: '냉각수 경고등',
+    meaning: '엔진 냉각수가 부족하거나 과열될 수 있어요.',
+    action: '엔진이 식은 후 냉각수를 확인하고, 부족하면 정비소 방문을 권장해요.',
+    danger: 'high',
+  },
+  {
+    id: 'abs',
+    icon: '⚡',
+    name: 'ABS 경고등',
+    meaning: '미끄러짐 방지(ABS) 시스템에 이상이 있어요.',
+    danger: 'medium',
+    action: '일반 브레이크는 작동하지만, 비상 제동 시 도움이 줄 수 있어요. 정비소 점검을 권장해요.',
+  },
+  {
+    id: 'airbag',
+    icon: '💨',
+    name: '에어백 경고등',
+    meaning: '에어백 시스템에 문제가 있어 사고 시 작동하지 않을 수 있어요.',
+    action: '가까운 정비소에서 에어백 시스템 점검을 받으세요.',
+    danger: 'high',
+  },
+  {
+    id: 'check',
+    icon: '⚠️',
+    name: '점검 경고등 (Check Engine)',
+    meaning: '차량 전반의 센서나 시스템에서 이상 신호가 왔어요.',
+    action: '심각하지 않을 수도 있지만, 가능한 빨리 진단을 받는 게 좋아요.',
+    danger: 'medium',
+  },
+  {
+    id: 'fuel',
+    icon: '⛽',
+    name: '연료 부족 경고등',
+    meaning: '연료가 거의 다 떨어졌어요.',
+    action: '가까운 주유소에서 주유하세요.',
+    danger: 'low',
+  },
+]
+
+export const DANGER_LABELS = {
+  low: { label: '낮음', color: '#6bcb9a' },
+  medium: { label: '주의', color: '#f5a623' },
+  high: { label: '위험', color: '#ff6b6b' },
+  critical: { label: '즉시 조치', color: '#d63031' },
+}
